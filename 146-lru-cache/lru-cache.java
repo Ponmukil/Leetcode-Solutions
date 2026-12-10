@@ -26,7 +26,7 @@ class LRUCache {
     
     public void put(int key, int value) {
         if(!map.containsKey(key) && map.size() >= capacity){
-            System.out.println("Ji");
+            //System.out.println("Ji");
             map.remove(list.get(0));
             list.remove(0);
         }
