@@ -11,8 +11,7 @@ class Solution {
 
             if(!map.containsKey(strS)) 
             {
-                ArrayList<String> a=new ArrayList<>();
-                map.put(strS, a);
+                map.put(strS, new ArrayList<>());
             }
             map.get(strS).add(str);
 
